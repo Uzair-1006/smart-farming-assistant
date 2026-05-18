@@ -1,0 +1,36 @@
+{
+  "heroTitle": "Smart Farming Assistant",
+  "heroSubtitle": "AI-powered crop recommendations based on soil and weather data.",
+  "features": {
+    "feature1": "Personalized crop suggestions",
+    "feature2": "Weather & soil analysis",
+    "feature3": "Multi-language support"
+  },
+  "stats": {
+    "stat1": "1000+ farmers helped",
+    "stat2": "50+ crops supported",
+    "stat3": "24/7 AI recommendations"
+  }, 
+  
+  "aboutTitle": "Our Idea & Mission",
+  "aboutDescription": "Smart Farming Assistant is designed to help farmers make informed decisions using AI-driven recommendations based on soil and weather data.",
+  "painPoint1": "Farmers struggle to know which crops are best suited for their soil and region.",
+  "painPoint2": "Weather unpredictability can ruin harvests without proper guidance.",
+  "painPoint3": "Access to modern farming insights is limited in rural areas.",
+  "recommendationTitle": "Recommended Crops",
+    "solutionFlowTitle": "How Smart Farming Assistant Works",
+  "flowStep1Title": "Soil Analysis",
+  "flowStep1Desc": "Our AI analyzes soil properties to understand nutrient levels and suitability for different crops.",
+  "flowStep2Title": "Weather Tracking",
+  "flowStep2Desc": "We monitor local weather patterns to anticipate risks like droughts or heavy rains.",
+  "flowStep3Title": "Crop Recommendation",
+  "flowStep3Desc": "Based on soil and weather data, AI suggests the best crops to plant and optimal sowing times.",
+  "flowStep4Title": "Harvest Planning",
+  "flowStep4Desc": "Farmers receive guidance on when to harvest for maximum yield and profitability.",
+  "ctaTitle": "Get Started with Smart Farming Assistant",
+  "ctaSubtitle": "Empower your farm with AI-driven insights. Plan better, plant smarter, and maximize your yield today.",
+  "ctaPrimaryBtn": "Start Now",
+  "ctaSecondaryBtn": "Learn More"
+
+}
+  
